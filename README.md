@@ -1,6 +1,8 @@
 # 🎭 Emotion Detection from Text — NLP Project
 
 A machine learning web application that detects **6 human emotions** from text using Natural Language Processing (NLP) techniques. Built with Python, Scikit-learn, and Streamlit.
+<img width="1763" height="844" alt="Screenshot_20-5-2026_123020_localhost" src="https://github.com/user-attachments/assets/181670be-7282-40de-83c6-8e2a27d75aa6" />
+<img width="1763" height="844" alt="Screenshot_20-5-2026_123039_localhost" src="https://github.com/user-attachments/assets/8163f9f6-aab0-4374-83d9-9f49bcac9629" />
 
 ## 🔍 What It Does
 
